@@ -58,7 +58,7 @@ export async function POST(request: Request) {
 
     // Send password reset email
     const { error: resetError } = await supabase.auth.resetPasswordForEmail(userProfile.email, {
-      redirectTo: `${process.env.NEXT_PUBLIC_SITE_URL || "https://globalsignalventures.vercel.app"}/auth/callback?next=/update-password`,
+      redirectTo: `${process.env.NEXT_PUBLIC_SITE_URL || "https://global-signal-ventures.vercel.app"}/auth/callback?next=/update-password`,
     });
 
     if (resetError) {
