@@ -1,3 +1,4 @@
+// Supabase browser client (publishable key, 2026 key migration)
 import { createBrowserClient } from '@supabase/ssr'
 
 export function createClient() {
