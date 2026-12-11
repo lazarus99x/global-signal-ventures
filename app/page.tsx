@@ -205,14 +205,14 @@ export default function Home() {
                 platform.
               </motion.p>
               <motion.div
-                className="inline-flex items-center gap-2 px-4 py-2 bg-[#00FE01]/5 border border-[#00FE01]/20 rounded-full mx-auto mt-4"
+                className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 px-4 py-2 bg-[#00FE01]/5 border border-[#00FE01]/20 rounded-full mx-auto mt-4"
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.4, duration: 0.6 }}
               >
-                <div className="w-2 h-2 rounded-full bg-[#00FE01] animate-pulse" />
-                <span className="text-xs sm:text-sm font-bold text-[#00FE01]/80">
-                  GSV
+                <div className="w-2 h-2 shrink-0 rounded-full bg-[#00FE01] animate-pulse" />
+                <span className="text-[11px] leading-tight sm:text-sm font-bold text-[#00FE01]/80 text-center">
+                  GLOBAL SIGNAL VENTURES
                 </span>
               </motion.div>
             </div>
