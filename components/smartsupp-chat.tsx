@@ -13,7 +13,7 @@ export function SmartsuppChat() {
     // Prevent duplicate loads
     if (document.getElementById("smartsupp-script")) return;
 
-    const key = "a06a54bdb18c4a74e2956f9a7e4d4bbaca96c42e";
+    const key = "7b76539e661ae3d8a9fb76e435d2dfd5b5a07048";
 
     // Initialize smartsupp
     (window as any)._smartsupp = (window as any)._smartsupp || {};
