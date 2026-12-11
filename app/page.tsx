@@ -50,7 +50,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-linear-to-br from-background via-background to-slate-900 flex flex-col">
       {/* Navigation */}
-      <nav className="fixed w-full backdrop-blur-md bg-background/80 z-50 flex items-center justify-between px-6 py-4 border-b border-border">
+      <nav className="fixed w-full backdrop-blur-md bg-background/80 z-50 flex items-center justify-between gap-2 px-4 sm:px-6 py-4 border-b border-border">
         <motion.div
           className="flex items-center gap-2"
           initial={{ opacity: 0, x: -20 }}
@@ -64,7 +64,7 @@ export default function Home() {
           >
             <motion.img
               src="/leverfi.png"
-              alt="GLOBAL SIGNAL VENTURES"
+              alt="GSV"
               width={40}
               height={40}
               className="rounded-xl"
@@ -74,17 +74,17 @@ export default function Home() {
             />
           </motion.div>
           <motion.span
-            className="text-xl sm:text-2xl font-extrabold text-foreground tracking-tight"
+            className="text-lg sm:text-2xl font-extrabold text-foreground tracking-tight"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
           >
-            GLOBAL SIGNAL VENTURES
+            GSV
           </motion.span>
         </motion.div>
 
         <motion.div
-          className="flex items-center gap-4"
+          className="flex items-center gap-2 sm:gap-4"
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5 }}
@@ -141,7 +141,7 @@ export default function Home() {
 
       {/* Hero Section */}
       <main className="flex-1 flex flex-col">
-        <div className="pt-32 pb-20 px-6 relative overflow-hidden">
+        <div className="pt-32 pb-20 px-4 sm:px-6 relative overflow-hidden">
           <BackgroundVideo
             sources={[
               { src: "/videos/reality.webm", type: "video/webm" },
@@ -172,7 +172,7 @@ export default function Home() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8 }}
               >
-                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-foreground leading-tight">
+                <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-foreground leading-tight">
                   Your Gateway to{" "}
                   <span className="relative inline-block">
                     <span className="relative z-10 text-[#00FE01]">
@@ -195,7 +195,7 @@ export default function Home() {
                 </h1>
               </motion.div>
               <motion.p
-                className="text-xl text-muted-foreground max-w-2xl mx-auto"
+                className="text-base sm:text-xl text-muted-foreground max-w-2xl mx-auto"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3, duration: 0.8 }}
@@ -212,7 +212,7 @@ export default function Home() {
               >
                 <div className="w-2 h-2 rounded-full bg-[#00FE01] animate-pulse" />
                 <span className="text-xs sm:text-sm font-bold text-[#00FE01]/80">
-                  GLOBAL SIGNAL VENTURES
+                  GSV
                 </span>
               </motion.div>
             </div>
@@ -263,7 +263,7 @@ export default function Home() {
         </div>
 
         {/* Feature Section */}
-        <div className="py-20 px-6 relative overflow-hidden">
+        <div className="py-20 px-4 sm:px-6 relative overflow-hidden">
           {/* <BackgroundVideo
             sources={[
               { src: "/videos/reality.webm", type: "video/webm" },
@@ -345,7 +345,7 @@ export default function Home() {
         </div>
 
         {/* Trust Signals */}
-        <div className="bg-card/50 backdrop-blur-sm py-8 px-6 border-y border-border relative overflow-hidden">
+        <div className="bg-card/50 backdrop-blur-sm py-8 px-4 sm:px-6 border-y border-border relative overflow-hidden">
           <motion.div
             className="absolute inset-0"
             animate={{
@@ -403,7 +403,7 @@ export default function Home() {
         </div>
 
         {/* Phone Mockup Section */}
-        <div className="py-32 px-6 relative">
+        <div className="py-32 px-4 sm:px-6 relative">
           <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
             <motion.div
               className="space-y-6 order-2 md:order-1"
@@ -464,7 +464,7 @@ export default function Home() {
         </div>
 
         {/* Feature Section */}
-        <div className="py-20 px-6 relative overflow-hidden">
+        <div className="py-20 px-4 sm:px-6 relative overflow-hidden">
           <BackgroundVideo
             sources={[
               { src: "/videos/lines.webm", type: "video/webm" },
@@ -530,7 +530,7 @@ export default function Home() {
           </div>
         </div>
         {/* Security Section */}
-        <div className="bg-card/50 backdrop-blur-sm py-16 px-6 border-y border-border relative overflow-hidden">
+        <div className="bg-card/50 backdrop-blur-sm py-16 px-4 sm:px-6 border-y border-border relative overflow-hidden">
           <motion.div
             className="absolute inset-0"
             animate={{
@@ -595,7 +595,7 @@ export default function Home() {
         </div>
 
         {/* How It Works */}
-        <div className="py-24 px-6 relative overflow-hidden">
+        <div className="py-24 px-4 sm:px-6 relative overflow-hidden">
           <BackgroundVideo
             sources={[
               { src: "/videos/lines.webm", type: "video/webm" },
@@ -612,7 +612,7 @@ export default function Home() {
               viewport={{ once: true }}
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
-                How <span className="text-[#00FE01]">GLOBAL SIGNAL VENTURES</span> Works
+                How <span className="text-[#00FE01]">GSV</span> Works
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
                 Start your trading journey in three simple steps
@@ -672,7 +672,7 @@ export default function Home() {
         </div>
 
         {/* Global Leaders */}
-        <div className="py-20 px-6 bg-card/30 overflow-hidden">
+        <div className="py-20 px-4 sm:px-6 bg-card/30 overflow-hidden">
           <div className="max-w-5xl mx-auto">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <motion.div
@@ -691,7 +691,7 @@ export default function Home() {
                   <span className="text-[#00FE01]">Worldwide</span>
                 </h2>
                 <p className="text-muted-foreground">
-                  Join a global community of successful traders who trust GLOBAL SIGNAL VENTURES for their automated trading and AI-powered signal needs.
+                  Join a global community of successful traders who trust GSV for their automated trading and AI-powered signal needs.
                 </p>
                 <div className="grid grid-cols-2 gap-6">
                   {[
@@ -737,11 +737,11 @@ export default function Home() {
         </div>
 
         {/* CTA Section */}
-        <div className="py-20 px-6 text-center">
+        <div className="py-20 px-4 sm:px-6 text-center">
           <div className="max-w-4xl mx-auto space-y-8">
             <h2 className="text-4xl font-bold">Ready to Get Started?</h2>
             <p className="text-xl text-muted-foreground">
-              Join thousands of traders who have already discovered the GLOBAL SIGNAL VENTURES
+              Join thousands of traders who have already discovered the GSV
               advantage.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -772,8 +772,8 @@ export default function Home() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-border py-12 px-6 bg-background/80">
-        <div className="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+      <footer className="border-t border-border py-12 px-4 sm:px-6 bg-background/80">
+        <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
           <div>
             <h4 className="font-semibold mb-4">Platform</h4>
             <ul className="space-y-2">
@@ -862,6 +862,14 @@ export default function Home() {
             </ul>
           </div>
           <div>
+            <h4 className="font-semibold mb-4">Contact</h4>
+            <ul className="space-y-2">
+              <li>
+                <a href="mailto:contact@globalsignalventures.online" className="break-all text-sm text-muted-foreground hover:text-foreground">contact@globalsignalventures.online</a>
+              </li>
+            </ul>
+          </div>
+          <div>
             <h4 className="font-semibold mb-4">Legal</h4>
             <ul className="space-y-2">
               <li>
@@ -891,8 +899,11 @@ export default function Home() {
             </ul>
           </div>
         </div>
-        <div className="mt-12 pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p>© 2025 GLOBAL SIGNAL VENTURES. All rights reserved.</p>
+        <div className="mt-12 border-t border-border pt-8 text-center text-sm text-muted-foreground">
+          <p>© 2025 GSV. All rights reserved.</p>
+          <p className="mt-2">Contact:{" "}
+            <a href="mailto:contact@globalsignalventures.online" className="break-all text-[#00FE01] hover:underline">contact@globalsignalventures.online</a>
+          </p>
         </div>
       </footer>
     </div>
